@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NTM Removal Services LLC | No Trash Missed | Fox Valley Junk Removal</title>
+  <meta name="description" content="Professional junk removal in Appleton, Menasha, Neenah, Oshkosh and surrounding Fox Valley areas. Free estimates. Starting at $85. Call or text 715-679-6421.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #0a0a0a;
+      --black-soft: #111111;
+      --black-card: #161616;
+      --gold: #c9a227;
+      --gold-light: #e0b93d;
+      --gold-dark: #a8841a;
+      --white: #ffffff;
+      --off-white: #f5f5f5;
+      --gray: #a1a1aa;
+      --dark-text: #e5e5e5;
+      --success: #22c55e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--dark-text);
+      line-height: 1.6;
+      background: var(--black);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Header */
+    header {
+      background: var(--black);
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.5);
+      border-bottom: 1px solid rgba(201,162,39,0.25);
+    }
+
+    .header-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .logo-wrap img {
+      height: 58px;
+      width: auto;
+      /* Transparent PNG on pure black — no hard edges or box */
+      background: transparent;
+      mix-blend-mode: normal;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .logo-text strong {
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--gold-light);
+    }
+
+    .logo-text span {
+      font-size: 0.7rem;
+      color: rgba(255,255,255,0.7);
+      font-weight: 500;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.9);
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--gold-light);
+    }
+
+    .header-cta {
+      background: var(--gold);
+      color: var(--black);
+      font-weight: 700;
+      font-size: 0.875rem;
+      padding: 0.55rem 1.1rem;
+      border-radius: 6px;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .header-cta:hover {
+      background: var(--gold-light);
+      transform: translateY(-1px);
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+      padding: 0.25rem;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(160deg, #000000 0%, #0d0d0d 40%, #1a1508 100%);
+      color: white;
+      padding: 4rem 1.25rem 4.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 70% 20%, rgba(201,162,39,0.12) 0%, transparent 55%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Logo as faded background watermark */
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      right: -5%;
+      transform: translateY(-50%);
+      width: min(520px, 55vw);
+      height: min(430px, 45vw);
+      background: url('logo_bg.png') center / contain no-repeat;
+      opacity: 0.12;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2.5rem;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-logo {
+      height: 140px;
+      width: auto;
+      margin-bottom: 1.25rem;
+      background: transparent;
+      display: block;
+    }
+
+    @media (max-width: 600px) {
+      .hero-logo {
+        height: 100px;
+      }
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 .gold {
+      color: var(--gold-light);
+    }
+
+    .hero-tagline {
+      font-size: 1.15rem;
+      color: rgba(255,255,255,0.88);
+      margin-bottom: 1.5rem;
+      max-width: 32rem;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .badge {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.18);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.4rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: all 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--black);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(201,162,39,0.4);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: white;
+      border: 2px solid rgba(255,255,255,0.45);
+    }
+
+    .btn-outline:hover {
+      border-color: white;
+      background: rgba(255,255,255,0.08);
+    }
+
+    .hero-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 16px;
+      padding: 1.75rem;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-card h3 {
+      font-size: 1rem;
+      color: var(--gold-light);
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+
+    .hero-card .phone {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
+    }
+
+    .hero-card .phone a {
+      color: white;
+    }
+
+    .hero-card p {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 1rem;
+    }
+
+    .hero-card .quick-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .hero-card .quick-links a {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.6rem 0.85rem;
+      background: rgba(255,255,255,0.08);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+
+    .hero-card .quick-links a:hover {
+      background: rgba(255,255,255,0.15);
+    }
+
+    /* Sections common */
+    section {
+      padding: 4rem 1.25rem;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      font-weight: 800;
+      color: var(--gold-light);
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-header p {
+      color: var(--gray);
+      max-width: 36rem;
+      margin: 0 auto;
+      font-size: 1.05rem;
+    }
+
+    /* Pricing */
+    .pricing {
+      background: var(--black-soft);
+    }
+
+    .price-note {
+      background: rgba(201,162,39,0.1);
+      border: 1px solid rgba(201,162,39,0.35);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+    }
+
+    .price-note strong {
+      color: var(--gold-light);
+    }
+
+    .price-note p {
+      font-size: 0.95rem;
+      color: #e8d48b;
+      line-height: 1.5;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .price-card {
+      background: var(--black-card);
+      border: 1px solid rgba(201,162,39,0.2);
+      border-radius: 14px;
+      padding: 1.5rem;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .price-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+      border-color: rgba(201,162,39,0.5);
+    }
+
+    .price-card.featured {
+      background: linear-gradient(180deg, #1a1508 0%, #0d0d0d 100%);
+      color: white;
+      border: 1px solid var(--gold);
+    }
+
+    .price-card.featured .load-size {
+      color: var(--gold-light);
+    }
+
+    .price-card.featured .desc {
+      color: rgba(255,255,255,0.8);
+    }
+
+    .price-card.featured .starting {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .load-size {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      margin-bottom: 0.35rem;
+    }
+
+    .price-card .amount {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      letter-spacing: -0.03em;
+    }
+
+    .price-card.featured .amount {
+      color: var(--gold-light);
+    }
+
+    .starting {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--gray);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.75rem;
+    }
+
+    .desc {
+      font-size: 0.9rem;
+      color: var(--gray);
+      flex-grow: 1;
+      margin-bottom: 1rem;
+    }
+
+    .price-card ul {
+      list-style: none;
+      font-size: 0.85rem;
+      color: var(--gray);
+    }
+
+    .price-card.featured ul {
+      color: rgba(255,255,255,0.75);
+    }
+
+    .price-card ul li {
+      padding: 0.2rem 0;
+      padding-left: 1.1rem;
+      position: relative;
+    }
+
+    .price-card ul li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    .price-card.featured ul li::before {
+      color: var(--gold-light);
+    }
+
+    /* Extra pricing */
+    .extra-pricing {
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .extra-card {
+      background: var(--black-card);
+      border: 1px solid rgba(201,162,39,0.3);
+      border-radius: 12px;
+      padding: 1.35rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .extra-card h4 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .extra-card p {
+      font-size: 0.85rem;
+      color: var(--gray);
+      margin-top: 0.2rem;
+    }
+
+    .extra-card .price-tag {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      white-space: nowrap;
+    }
+
+    .extra-card .price-tag small {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--gray);
+      text-transform: uppercase;
+    }
+
+    /* What's included */
+    .included {
+      background: var(--black);
+    }
+
+    .included-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .include-item {
+      background: var(--black-card);
+      border-radius: 12px;
+      padding: 1.35rem;
+      border: 1px solid rgba(201,162,39,0.2);
+      text-align: center;
+    }
+
+    .include-item .icon {
+      font-size: 1.75rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .include-item h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 0.35rem;
+    }
+
+    .include-item p {
+      font-size: 0.875rem;
+      color: var(--gray);
+    }
+
+    .notes-box {
+      margin-top: 2rem;
+      background: var(--black-card);
+      border-left: 4px solid var(--gold);
+      border-radius: 0 10px 10px 0;
+      padding: 1.25rem 1.5rem;
+    }
+
+    .notes-box h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 0.6rem;
+    }
+
+    .notes-box ul {
+      list-style: none;
+      font-size: 0.9rem;
+      color: var(--gray);
+    }
+
+    .notes-box ul li {
+      padding: 0.3rem 0;
+      padding-left: 1.1rem;
+      position: relative;
+    }
+
+    .notes-box ul li::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* Areas */
+    .areas {
+      background: var(--black-soft);
+    }
+
+    .areas-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      justify-content: center;
+      max-width: 800px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .area-pill {
+      background: var(--black-card);
+      border: 1px solid rgba(201,162,39,0.3);
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--gold-light);
+    }
+
+    .areas-note {
+      text-align: center;
+      color: var(--gray);
+      font-size: 0.95rem;
+    }
+
+    /* Reviews */
+    .reviews {
+      background: var(--black);
+      color: white;
+      border-top: 1px solid rgba(201,162,39,0.2);
+    }
+
+    .reviews .section-header h2 {
+      color: var(--gold-light);
+    }
+
+    .reviews .section-header p {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .review-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 1.35rem;
+    }
+
+    .stars {
+      color: var(--gold-light);
+      font-size: 1rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.6rem;
+    }
+
+    .review-card p {
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.9);
+      margin-bottom: 0.85rem;
+      font-style: italic;
+    }
+
+    .review-card .author {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--gold-light);
+    }
+
+    .review-form-wrap {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 14px;
+      padding: 1.75rem;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    .review-form-wrap h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.35rem;
+      color: var(--gold-light);
+    }
+
+    .review-form-wrap > p {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: rgba(255,255,255,0.9);
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 0.7rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.08);
+      color: white;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: rgba(255,255,255,0.45);
+    }
+
+    .form-group textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .btn-submit {
+      width: 100%;
+      justify-content: center;
+      margin-top: 0.5rem;
+    }
+
+    /* Contact */
+    .contact {
+      background: var(--black-soft);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .contact-info h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      margin-bottom: 1rem;
+    }
+
+    .contact-methods {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .contact-method {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      padding: 1rem 1.15rem;
+      background: var(--black-card);
+      border-radius: 10px;
+      border: 1px solid rgba(201,162,39,0.25);
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .contact-method:hover {
+      border-color: var(--gold);
+      background: rgba(201,162,39,0.08);
+    }
+
+    .contact-method .icon {
+      font-size: 1.4rem;
+      width: 2.2rem;
+      text-align: center;
+    }
+
+    .contact-method .label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--gray);
+    }
+
+    .contact-method .value {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .contact-cta-box {
+      background: linear-gradient(135deg, #1a1508 0%, #0d0d0d 100%);
+      color: white;
+      border-radius: 14px;
+      padding: 2rem;
+      text-align: center;
+      border: 1px solid rgba(201,162,39,0.35);
+    }
+
+    .contact-cta-box h3 {
+      font-size: 1.35rem;
+      margin-bottom: 0.5rem;
+      color: var(--gold-light);
+    }
+
+    .contact-cta-box p {
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    .contact-cta-box .big-phone {
+      font-size: 1.85rem;
+      font-weight: 800;
+      margin-bottom: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    .contact-cta-box .big-phone a {
+      color: var(--gold-light);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--black);
+      color: rgba(255,255,255,0.7);
+      padding: 2.5rem 1.25rem 1.5rem;
+      text-align: center;
+      border-top: 1px solid rgba(201,162,39,0.25);
+    }
+
+    footer .footer-logo {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1.25rem;
+    }
+
+    footer .footer-logo img {
+      height: 110px;
+      width: auto;
+      background: transparent;
+    }
+
+    footer .tagline {
+      color: var(--gold-light);
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+
+    footer .areas-footer {
+      font-size: 0.85rem;
+      margin-bottom: 1.25rem;
+      max-width: 40rem;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    footer .copy {
+      font-size: 0.8rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 1.25rem;
+      margin-top: 0.5rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      nav {
+        display: none;
+      }
+      .mobile-toggle {
+        display: block;
+      }
+      .header-cta {
+        display: none;
+      }
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+      .hero-card {
+        order: -1;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .hero {
+        padding: 2.5rem 1rem 3rem;
+      }
+      .hero-actions {
+        flex-direction: column;
+      }
+      .btn {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
+    /* Mobile nav open */
+    nav.open {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--black);
+      padding: 1rem;
+      gap: 0.75rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+      border-bottom: 1px solid rgba(201,162,39,0.25);
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <a href="#" class="logo-wrap">
+        <img src="logo.png" alt="NTM Removal Services LLC">
+        <div class="logo-text">
+          <strong>NTM REMOVAL SERVICES LLC</strong>
+          <span>No Trash Missed</span>
+        </div>
+      </a>
+      <nav id="mainNav">
+        <a href="#pricing">Pricing</a>
+        <a href="#included">Why Choose Us</a>
+        <a href="#areas">Service Area</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="tel:7156796421" class="header-cta">Call / Text 715-679-6421</a>
+      <button class="mobile-toggle" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <img src="logo_hero.png" alt="NTM Removal Services LLC" class="hero-logo">
+        <h1>NTM Removal Services LLC<br><span class="gold">No Trash Missed</span></h1>
+        <p class="hero-tagline">Fast, professional, and locally owned. We load it, haul it, and dispose of it the right way — so you don't have to lift a finger.</p>
+        <div class="hero-badges">
+          <span class="badge">✓ Free photo / on-site estimates</span>
+          <span class="badge">✓ No hidden fees</span>
+          <span class="badge">✓ Locally owned & operated</span>
+        </div>
+        <div class="hero-actions">
+          <a href="tel:7156796421" class="btn btn-primary">📞 Call or Text Now</a>
+          <a href="#pricing" class="btn btn-outline">See Starting Prices</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Get a Free Estimate</h3>
+        <div class="phone"><a href="tel:7156796421">715-679-6421</a></div>
+        <p>Call or text anytime. We respond fast.</p>
+        <div class="quick-links">
+          <a href="tel:7156796421">📱 Call or Text 715-679-6421</a>
+          <a href="sms:7156796421">💬 Text for a photo estimate</a>
+          <a href="https://www.facebook.com/search/top/?q=NTM%20Removal%20Services%20LLC" target="_blank" rel="noopener">📘 Message us on Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2>Volume Pricing</h2>
+        <p>All prices shown are <strong>starting prices</strong>. Final price depends on volume, material type, and access. You always approve the price before we begin loading.</p>
+      </div>
+
+      <div class="price-note">
+        <span style="font-size:1.3rem">⚠️</span>
+        <p><strong>Important:</strong> These are starting prices only. Prices can change based on certain items (appliances with freon, tires, mattresses, electronics, etc.) and heavy materials (concrete, dirt, brick, wet debris, roofing, etc.), as well as stairs, long carries, or disassembly. We quote everything upfront — no surprises.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="load-size">Minimum</div>
+          <div class="amount">$85</div>
+          <div class="starting">Starting at</div>
+          <p class="desc">A few items or 1–2 bulky pieces (mattress, recliner, small appliance, etc.)</p>
+          <ul>
+            <li>Labor & loading included</li>
+            <li>Standard disposal</li>
+          </ul>
+        </div>
+
+        <div class="price-card">
+          <div class="load-size">¼ Load</div>
+          <div class="amount">$175</div>
+          <div class="starting">Starting at</div>
+          <p class="desc">Small room / closet cleanout or light pile (washer + dryer, vanity + toilets)</p>
+          <ul>
+            <li>Labor & loading included</li>
+            <li>Standard disposal</li>
+          </ul>
+        </div>
+
+        <div class="price-card">
+          <div class="load-size">½ Load</div>
+          <div class="amount">$275</div>
+          <div class="starting">Starting at</div>
+          <p class="desc">Bedroom of furniture or half a garage (multiple appliances + misc)</p>
+          <ul>
+            <li>Labor & loading included</li>
+            <li>Standard disposal</li>
+          </ul>
+        </div>
+
+        <div class="price-card">
+          <div class="load-size">¾ Load</div>
+          <div class="amount">$375</div>
+          <div class="starting">Starting at</div>
+          <p class="desc">Full garage or multiple rooms (moderate remodel debris)</p>
+          <ul>
+            <li>Labor & loading included</li>
+            <li>Standard disposal</li>
+          </ul>
+        </div>
+
+        <div class="price-card featured">
+          <div class="load-size">Full Load</div>
+          <div class="amount">$475</div>
+          <div class="starting">Starting at</div>
+          <p class="desc">Packed full (level with the walls) — large garage + extras, small apartment</p>
+          <ul>
+            <li>Labor & loading included</li>
+            <li>Standard disposal</li>
+            <li>Most popular for big jobs</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="extra-pricing">
+        <div class="extra-card">
+          <div>
+            <h4>Full Garage Cleanout</h4>
+            <p>Typical full garage (furniture, tools, clutter, appliances)</p>
+          </div>
+          <div class="price-tag">
+            <small>Starting at</small>
+            $500
+          </div>
+        </div>
+        <div class="extra-card">
+          <div>
+            <h4>Property / Estate Cleanout</h4>
+            <p>Whole-home, multi-room, or outdoor property cleanouts</p>
+          </div>
+          <div class="price-tag">
+            <small>Custom quote</small>
+            Call for price
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="included" id="included">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose Us</h2>
+        <p>Local, hard-working, and straightforward — here’s how we do business.</p>
+      </div>
+      <div class="included-grid">
+        <div class="include-item">
+          <div class="icon">💪</div>
+          <h4>Hard Working & Professional</h4>
+          <p>We treat your property and our customers with respect and do the heavy lifting for you.</p>
+        </div>
+        <div class="include-item">
+          <div class="icon">🚚</div>
+          <h4>Haul Away the Old</h4>
+          <p>We haul away the old to make room for the new — no leftover piles, no dump runs for you.</p>
+        </div>
+        <div class="include-item">
+          <div class="icon">♻️</div>
+          <h4>Eco-Friendly Disposal</h4>
+          <p>We handle your junk the right way — legal, responsible disposal every time.</p>
+        </div>
+        <div class="include-item">
+          <div class="icon">📸</div>
+          <h4>Free Estimates</h4>
+          <p>Photo estimates or free on-site quotes before we start loading.</p>
+        </div>
+      </div>
+
+      <div class="notes-box">
+        <h4>Important Notes</h4>
+        <ul>
+          <li>All prices are starting prices and can change based on certain items (appliances with freon, tires, mattresses, electronics, etc.) as well as heavy materials (concrete, dirt, brick, wet debris, roofing, etc.) due to higher dump fees and weight limits.</li>
+          <li>Extra labor for stairs, long carries, or disassembly may add a small fee.</li>
+          <li>Free photo estimates or free on-site quotes before we start loading.</li>
+          <li>No hidden fees. You approve the price before we begin.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Area -->
+  <section class="areas" id="areas">
+    <div class="container">
+      <div class="section-header">
+        <h2>Proudly Serving the Fox Valley</h2>
+        <p>Appleton and all locations within approximately 25 miles</p>
+      </div>
+      <div class="areas-list">
+        <span class="area-pill">Appleton</span>
+        <span class="area-pill">Menasha</span>
+        <span class="area-pill">Neenah</span>
+        <span class="area-pill">Oshkosh</span>
+        <span class="area-pill">Grand Chute</span>
+        <span class="area-pill">Fox Crossing</span>
+        <span class="area-pill">Kaukauna</span>
+        <span class="area-pill">Kimberly</span>
+        <span class="area-pill">Little Chute</span>
+        <span class="area-pill">Combined Locks</span>
+        <span class="area-pill">Hortonville</span>
+        <span class="area-pill">Greenville</span>
+        <span class="area-pill">Wrightstown</span>
+        <span class="area-pill">Sherwood</span>
+        <span class="area-pill">Black Creek</span>
+        <span class="area-pill">Seymour</span>
+        <span class="area-pill">New London</span>
+        <span class="area-pill">Winneconne</span>
+        <span class="area-pill">Chilton</span>
+        <span class="area-pill">Brillion</span>
+      </div>
+      <p class="areas-note">Don't see your town? Call or text us — we often serve a bit farther for the right jobs.</p>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <h2>What Customers Say</h2>
+        <p>Real local feedback. Leave your own review below — it helps other Fox Valley neighbors choose with confidence.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Showed up on time, worked fast, and the price was exactly what they quoted. Made my garage cleanout painless."</p>
+          <div class="author">— Mike R., Appleton</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Texted photos and got a clear estimate the same day. They hauled everything without any hassle. Highly recommend."</p>
+          <div class="author">— Sarah T., Menasha</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Professional, honest pricing, and they cleaned up after themselves. Will use NTM again for future cleanouts."</p>
+          <div class="author">— Jason K., Neenah</div>
+        </div>
+      </div>
+
+      <div class="review-form-wrap">
+        <h3>Leave a Review</h3>
+        <p>Share your experience. Your feedback helps us improve and helps other customers.</p>
+        <form id="reviewForm" onsubmit="submitReview(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="First name or initials" required>
+            </div>
+            <div class="form-group">
+              <label for="rating">Rating</label>
+              <select id="rating" name="rating" required>
+                <option value="5">★★★★★ Excellent</option>
+                <option value="4">★★★★☆ Great</option>
+                <option value="3">★★★☆☆ Good</option>
+                <option value="2">★★☆☆☆ Fair</option>
+                <option value="1">★☆☆☆☆ Poor</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="location">City / Town (optional)</label>
+            <input type="text" id="location" name="location" placeholder="e.g. Appleton, Menasha">
+          </div>
+          <div class="form-group">
+            <label for="review">Your Review</label>
+            <textarea id="review" name="review" placeholder="Tell us about the service..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">Submit Review</button>
+        </form>
+        <p id="formMsg" style="display:none; margin-top:1rem; text-align:center; color:var(--gold-light); font-weight:600;"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Ready to Clear the Clutter?</h2>
+        <p>Call, text, or message us. Free estimates available.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Get in Touch</h3>
+          <div class="contact-methods">
+            <a href="tel:7156796421" class="contact-method">
+              <span class="icon">📞</span>
+              <div>
+                <div class="label">Call</div>
+                <div class="value">715-679-6421</div>
+              </div>
+            </a>
+            <a href="sms:7156796421" class="contact-method">
+              <span class="icon">💬</span>
+              <div>
+                <div class="label">Text</div>
+                <div class="value">715-679-6421</div>
+              </div>
+            </a>
+            <a href="https://www.facebook.com/search/top/?q=NTM%20Removal%20Services%20LLC" target="_blank" rel="noopener" class="contact-method">
+              <span class="icon">📘</span>
+              <div>
+                <div class="label">Facebook</div>
+                <div class="value">Message NTM Removal Services</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-cta-box">
+          <h3>Free Estimate</h3>
+          <p>Send photos by text for the fastest quote, or call to schedule an on-site visit.</p>
+          <div class="big-phone"><a href="tel:7156796421">715-679-6421</a></div>
+          <a href="tel:7156796421" class="btn btn-primary" style="width:100%; justify-content:center;">Call or Text Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-logo">
+      <img src="logo.png" alt="NTM Removal Services LLC">
+    </div>
+    <p class="tagline">“No Trash Missed”</p>
+    <p class="areas-footer">Serving Appleton, Menasha, Neenah, Oshkosh, Grand Chute, Kaukauna, Kimberly, Little Chute & surrounding Fox Valley communities within ~25 miles.</p>
+    <p class="copy">© 2026 NTM Removal Services LLC · All rights reserved · 715-679-6421</p>
+  </footer>
+
+  <script>
+    // Mobile menu
+    document.getElementById('menuBtn').addEventListener('click', function() {
+      document.getElementById('mainNav').classList.toggle('open');
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          document.getElementById('mainNav').classList.remove('open');
+        }
+      });
+    });
+
+    // Review form – thank you + encourage texting the review
+    function submitReview(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const rating = document.getElementById('rating').value;
+      const location = document.getElementById('location').value.trim();
+      const review = document.getElementById('review').value.trim();
+
+      const stars = '★'.repeat(parseInt(rating)) + '☆'.repeat(5 - parseInt(rating));
+      const smsBody = encodeURIComponent(
+        `NTM Review from ${name}${location ? ' (' + location + ')' : ''}\n${stars} (${rating}/5)\n\n${review}`
+      );
+
+      // Open SMS so the customer can easily text the review
+      window.location.href = `sms:7156796421?body=${smsBody}`;
+
+      const msg = document.getElementById('formMsg');
+      msg.style.display = 'block';
+      msg.textContent = 'Thank you! Your messaging app should open so you can send the review by text. We appreciate the feedback!';
+      document.getElementById('reviewForm').reset();
+    }
+  </script>
+</body>
+</html>
